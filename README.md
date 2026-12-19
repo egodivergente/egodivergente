@@ -1,51 +1,44 @@
-# EGODIVERGENTE
+# Vidal Domínguez · Egodivergente Studio
 
-**Vidal Dominguez · Software, inteligencia artificial y salud digital**
+**Enfermero y desarrollador. Construyo aplicaciones, agentes de IA y automatizaciones que se pueden probar, no solo enseñar.**
 
-Enfermero y desarrollador de herramientas digitales. Diseño aplicaciones Android, sistemas de agentes, automatización de procesos y experiencias creativas con IA.
+Trabajo entre la planta y el código: esa doble mirada es mi ventaja. Diseño producto desde problemas reales —turnos, guardias, flujos clínicos, creación audiovisual— y lo llevo a software funcionando en Android, Windows y la web.
 
-[Portfolio profesional](https://egodivergente.com) · [Nexus — escaparate](https://egodivergente.com/nexus-showcase/)
+🌐 **[egodivergente.com](https://egodivergente.com)** — portfolio, servicios y proyectos en detalle.
 
-## Ecosistema de proyectos
+## Proyectos destacados
 
-**59 repositorios privados de desarrollo.** El código fuente no está disponible públicamente. Este índice muestra una selección de proyectos, prototipos y herramientas de mi ecosistema, sin acceso a sus implementaciones.
+### Nexus — agente de IA y estudio creativo
+Conversación, imagen, vídeo, audio, guion y edición sobre el mismo proyecto, en Android y Windows. El agente conoce tu proyecto, eliges el modelo y sabes lo que cuesta cada generación antes de lanzarla.
 
-| Inteligencia artificial y agentes | Creación audiovisual y multimedia |
-| --- | --- |
-| **Nexus** — plataforma creativa con IA | **Corte** — edición de vídeo |
-| AXEL Hub | CineVault / CineVault48 |
-| AXEL AI | CreatorVault |
-| AXEL Native | PhotoLayers Studio |
-| Aki / Aki Chat / Aki Remoto | AudioTrim / Recortar Audio |
-| Antigravity Launcher | Clasificador de fotos |
-| Nexus Studio | Alexia |
-| Nexus Studio MCP | AXEL Music |
-| Salón | AXEL Media TV |
+[![Nexus Cut en Android](https://egodivergente.com/assets/img/m-cut.webp)](https://egodivergente.com)
 
-| Salud digital y productividad | Automatización e infraestructura |
-| --- | --- |
-| **BRÚJULA** — prototipo académico de salud digital | AXEL Android |
-| AXEL Work | AXEL Console |
-| AXEL Task | AXEL Control |
-| AXEL Drobe | AXEL Portable |
-| NutriShift | AXEL Stream |
-| VidalFinanzas | AXEL TV |
-| RideHub | AXEL Browse |
-| Despeja | AXEL Shell |
-| ClipTree | Dr. AXEL |
-| PromptClip | S25 Manager |
-| DisAster | Aki USB |
-| AppOrganizer | Dreame |
+*En desarrollo, sin descarga pública todavía. [Verlo por dentro](https://egodivergente.com)*
 
-Además, desarrollo herramientas privadas para flujos clínicos y otros proyectos personales. Sus detalles no forman parte del escaparate público.
+### Relevo — cambios de turno para enfermería
+Organizar turnos y coordinar intercambios sin cadenas de WhatsApp: coincidencias explicadas, descanso protegido frente a doblajes y acuerdos registrados.
 
-## Áreas de trabajo
+*Proyecto propio, en desarrollo.*
 
-`Android` · `Kotlin` · `Jetpack Compose` · `Python` · `Agentes de IA` · `APIs` · `Automatización` · `Salud digital` · `Creación audiovisual`
+### AXEL — ecosistema personal de dispositivos
+Hub, agente y control remoto autenticado de mis equipos (Android, Windows y servidor Linux), con automatización entre dispositivos y privacidad por diseño.
 
-Máster Universitario en Salud Digital · Universitat Oberta de Catalunya.
+*Infraestructura propia en producción diaria.*
 
----
+## Qué hago
 
-El portfolio y el escaparate de Nexus son públicos; los repositorios de desarrollo permanecen privados.
+- **Apps Android** en Kotlin y Jetpack Compose, con núcleos independientes de la interfaz.
+- **Agentes de IA** con herramientas, seguimiento de tareas y elección de modelo por el usuario.
+- **Automatización** entre dispositivos y servicios, local-first siempre que se puede.
+- **Salud digital**: Máster Universitario en Salud Digital (UOC) y experiencia clínica real en enfermería.
+- **Creación audiovisual** con IA: guion, storyboard, montaje y exportación.
 
+## Stack
+
+`Kotlin` · `Jetpack Compose` · `Python` · `TypeScript` · `APIs de IA` · `MCP` · `Linux` · `Automatización`
+
+## Sobre este GitHub
+
+La mayor parte de mi código vive en repositorios privados; este perfil es el escaparate. Aquí encontrarás el portfolio web y las presentaciones públicas de mis proyectos. Si quieres ver algo por dentro, escríbeme.
+
+📍 Madrid · Trabajo en remoto, en español e inglés
