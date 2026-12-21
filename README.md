@@ -13,6 +13,11 @@ Captura las pantallas de tu app, marca lo que falla y expórtalo en un ZIP listo
 
 **[Descargar el APK (v1.1.0)](https://github.com/egodivergente/noteshot-app/releases/latest)** · [Código y documentación](https://github.com/egodivergente/noteshot-app) · *Google Play: próximamente*
 
+### APK Explorer — recorre y captura las pantallas de tus apps
+Observa la app que tú navegas, captura sus pantallas con un botón de la notificación, oculta los campos de texto y exporta el resultado en un ZIP. Incluye también una herramienta de PC para agentes de IA. Funciona muy bien junto a NoteShot.
+
+**[Descargar la APK (0.5.0-preview)](https://github.com/egodivergente/apk-explorer/releases/latest)** · [Código y documentación](https://github.com/egodivergente/apk-explorer)
+
 ### Nexus — agente de IA y estudio creativo
 Conversación, imagen, vídeo, audio, guion y edición sobre el mismo proyecto, en Android y Windows. El agente conoce tu proyecto, eliges el modelo y sabes lo que cuesta cada generación antes de lanzarla.
 
