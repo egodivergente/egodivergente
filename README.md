@@ -8,6 +8,11 @@ Trabajo entre la planta y el código: esa doble mirada es mi ventaja. Diseño pr
 
 ## Proyectos destacados
 
+### NoteShot — capturas anotadas para Android
+Captura las pantallas de tu app, marca lo que falla y expórtalo en un ZIP listo para dárselo a un agente de IA o a tu equipo. Sin cuenta, sin internet, todo en el móvil.
+
+**[Descargar el APK (v1.1.0)](https://github.com/egodivergente/noteshot-app/releases/latest)** · [Código y documentación](https://github.com/egodivergente/noteshot-app) · *Google Play: próximamente*
+
 ### Nexus — agente de IA y estudio creativo
 Conversación, imagen, vídeo, audio, guion y edición sobre el mismo proyecto, en Android y Windows. El agente conoce tu proyecto, eliges el modelo y sabes lo que cuesta cada generación antes de lanzarla.
 
@@ -15,8 +20,8 @@ Conversación, imagen, vídeo, audio, guion y edición sobre el mismo proyecto, 
 
 *En desarrollo, sin descarga pública todavía. [Verlo por dentro](https://egodivergente.com)*
 
-### Relevo — cambios de turno para enfermería
-Organizar turnos y coordinar intercambios sin cadenas de WhatsApp: coincidencias explicadas, descanso protegido frente a doblajes y acuerdos registrados.
+### Tino — calendario y cambios de turno para enfermería
+Tino, el zorro, es tu agente negociador personal: cruza los calendarios de tus compañeros y propone cambios de turno sin cadenas de WhatsApp, con descanso protegido frente a doblajes y acuerdos registrados.
 
 *Proyecto propio, en desarrollo.*
 
@@ -39,6 +44,6 @@ Hub, agente y control remoto autenticado de mis equipos (Android, Windows y serv
 
 ## Sobre este GitHub
 
-La mayor parte de mi código vive en repositorios privados; este perfil es el escaparate. Aquí encontrarás el portfolio web y las presentaciones públicas de mis proyectos. Si quieres ver algo por dentro, escríbeme.
+Voy abriendo mis proyectos poco a poco, a medida que están listos para que otros los prueben. Hoy puedes descargar y revisar **NoteShot**; el resto lo encontrarás aquí según se vayan publicando, y mientras tanto tienes el portfolio web y las presentaciones. Si quieres ver algo por dentro, escríbeme.
 
 📍 Madrid · Trabajo en remoto, en español e inglés
